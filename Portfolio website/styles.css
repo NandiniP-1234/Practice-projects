@@ -1,0 +1,114 @@
+body{
+    margin: 10px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #114357;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    /* border-bottom: 3px solid #74777c; */
+    background-color: rgba(20, 40, 50, 0.9); 
+    border-radius: 7px;
+}
+.navbar li{
+    list-style-type: none;
+    display: inline;
+    margin: 3px ;
+    /* padding: 3px 3px;   */
+}
+.navbar a{
+    text-decoration: none;
+    padding: 10px 20px;
+    color: #42c7f0;
+    transition: all 0.3s ease;    
+}
+.navbar a:hover{
+    background-color: #0e2d36;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.container{
+    height: 100%;
+}
+#home{
+    text-align: center;
+    padding: 50px 20px ;
+    /* margin: 0; */
+    
+}
+#home h1{
+    font-size: 40px;
+    color: #05a8c5;
+}
+
+#home h2{
+    font-size: 20px;
+    color: #57d1f7;
+    margin-top: 20px;
+}
+#education h3{
+    font-size: 16px;
+}
+#skills ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+}
+#skills li{
+    list-style: none;
+    background-color: #3a606b;
+    padding: 8px 15px;
+    border-radius: 7px;
+    color: #bee0eb;
+    font-size: 16px;
+}
+.container h2{
+    color:#18b2e0 ;
+
+}
+.container h3{
+    color: #76d5f1;
+}
+.container p , li , ul{
+    color: #bee0eb;
+}
+.project {
+    display: flex;
+    /* flex: 1; */
+    justify-content:space-between;
+    /* width: 20px; */
+    gap: 20px;
+}
+.project div{
+    flex: 1;
+    border : 3px solid #9ea0a3;
+    border-radius: 8px;
+    padding : 15px;
+    align-content: center;
+    background-color: #355b65;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project div:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 12px rgba(0,0,0,0.3);
+}
+.project h3{
+    align-content: center;
+}
+#contact a{
+    color: #6ee3f8;
+}
+#contact a:hover{
+    color: #e2ebec;
+    font-size: 18px;
+}
+
+section{
+    padding: 20px 20px;
+}

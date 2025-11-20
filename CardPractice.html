@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card for flowers</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playwrite+MX+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+        body{
+            background-color: #1e1f1f;
+            font-family: "Raleway", sans-serif;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            background-color: #1d1a1a;
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+            align-items : center;
+            background-color: #c4aeae;
+            border-radius: 50px;
+            max-width: 400px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+            
+        }
+        img{
+            width: 250px;
+            border-radius: 20px;
+            margin-top: 10px;
+            
+        }
+        h1{
+            color: #801919;
+            font-size: 40px;
+            margin: 0;
+            padding: 0;
+        }
+        h2{
+            margin: 0;
+            padding: 10px;
+            color: #923c4b;
+            font-size: 1.4rem;
+        }
+        button{
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid #7e7171;
+            border-radius: 8px;
+            background-color: #531043;
+            width: 150px;
+            color: #ebdddd;
+            font-weight: bolder;
+            transition: transform .3s ease-in-out;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: #640252;
+            transform: scale(1.03);
+            
+        }
+        .buttons{
+            display: flex;
+            gap: 10px;
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <img src="./boquet1.webp" alt="A flowers bouquet">
+            <h1>Petals of Joy</h1>
+            <h2>Because every flower tells a story</h2>
+            <div class="buttons">
+                <button>Buy now</button>
+                <button>Add to cart</button>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
